@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "golang/govulncheck-action",
+    "synced_tag": "v1.1.0",
+    "synced_commit": "d7259e386792f25980258e34450d611b2848c534",
+    "archived": false
+  }
+}
